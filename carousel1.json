@@ -7,8 +7,8 @@
       "image": "IMG_1335.JPG",
       "valign": "bottom",
       "blocks": [
-        { "type": "body",     "text": "You could hit 100k followers and" },
-        { "type": "emphasis", "text": "still be broke." }
+        { "type": "body",     "role": "supporting", "text": "You could hit 100k followers and" },
+        { "type": "emphasis", "role": "main",        "text": "still be broke." }
       ]
     },
     {
@@ -23,6 +23,7 @@
     {
       "image": "IMG_2466.JPG",
       "valign": "bottom",
+      "list": true,
       "blocks": [
         { "type": "numbered", "n": 1, "text": "Change the algorithm and your reach drops overnight." },
         { "type": "numbered", "n": 2, "text": "Get banned or shadowbanned and years of work disappear in a day." }
@@ -40,6 +41,7 @@
     {
       "image": "IMG_1589.JPG",
       "valign": "bottom",
+      "list": true,
       "blocks": [
         { "type": "body",     "text": "What actually protects you is what you own." },
         { "type": "spacer",   "height": 32 },
