@@ -1,0 +1,65 @@
+{
+  "title": "Example Carousel — replace with real topic",
+  "pillar": "perspective-shifting",
+  "images_dir": "images",
+  "slides": [
+    {
+      "style": "hook",
+      "text": "Most founders don't have a content problem.",
+      "subtext": "They have a clarity problem.",
+      "image": "slide1.jpg",
+      "uppercase": false,
+      "accent_words": ["clarity"],
+      "scrim": { "direction": "full", "opacity": 0.55 }
+    },
+    {
+      "style": "framework",
+      "text": "There are 3 stages every founder goes through before their content finally lands.",
+      "image": "slide2.jpg",
+      "scrim": { "direction": "bottom", "opacity": 0.70 },
+      "valign": "bottom"
+    },
+    {
+      "style": "framework",
+      "text": "Stage 1: Talking about what you do.",
+      "subtext": "Everyone ignores this. They've heard it.",
+      "image": "slide3.jpg",
+      "scrim": { "direction": "full", "opacity": 0.50 }
+    },
+    {
+      "style": "framework",
+      "text": "Stage 2: Talking about how you do it.",
+      "subtext": "More interesting. Still not enough.",
+      "image": "slide4.jpg",
+      "scrim": { "direction": "full", "opacity": 0.50 }
+    },
+    {
+      "style": "framework",
+      "text": "Stage 3: Talking about why it matters — in a way only you can.",
+      "subtext": "This is where the audience locks in.",
+      "image": "slide5.jpg",
+      "accent_words": ["only you"],
+      "scrim": { "direction": "full", "opacity": 0.55 }
+    },
+    {
+      "style": "reflective",
+      "text": "It took me 18 months of posting to realize I was stuck in Stage 1.",
+      "image": "slide6.jpg",
+      "scrim": { "direction": "full", "opacity": 0.60 }
+    },
+    {
+      "style": "hook",
+      "text": "Your story is the strategy.",
+      "image": "slide7.jpg",
+      "uppercase": true,
+      "scrim": { "direction": "full", "opacity": 0.50 }
+    },
+    {
+      "style": "reflective",
+      "text": "If you're a founder building in public, save this. You'll need it when the content starts to feel pointless.",
+      "image": "slide8.jpg",
+      "scrim": { "direction": "bottom", "opacity": 0.75 },
+      "valign": "bottom"
+    }
+  ]
+}
