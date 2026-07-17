@@ -8,16 +8,17 @@
       "valign": "bottom",
       "blocks": [
         { "type": "body",     "role": "supporting", "text": "You could hit 100k followers and" },
-        { "type": "emphasis", "role": "main",        "text": "still be broke." }
+        { "type": "key",      "role": "main",        "text": "still be broke." }
       ]
     },
     {
       "image": "IMG_2531.JPG",
       "valign": "bottom",
       "blocks": [
-        { "type": "sentence", "text": "Every post lives on someone else's platform." },
-        { "type": "sentence", "text": "Instagram didn't build your business." },
-        { "type": "body",     "text": "They just rent you a wall to talk on." }
+        { "type": "body",     "text": "Every post lives on\nsomeone else's platform." },
+        { "type": "body",     "text": "Instagram didn't build\nyour business." },
+        { "type": "spacer",   "height": 12 },
+        { "type": "key",      "text": "They just rent you\na wall to talk on.", "annotation": "underline" }
       ]
     },
     {
@@ -33,9 +34,9 @@
       "image": "IMG_2154.JPG",
       "valign": "bottom",
       "blocks": [
-        { "type": "heading",  "text": "Followers can't be emailed." },
-        { "type": "spacer",   "height": 16 },
-        { "type": "body",     "text": "They can't be reached if the platform changes the rules or you lose access to the account." }
+        { "type": "key",      "text": "Followers can't\nbe emailed.", "annotation": "circle" },
+        { "type": "spacer",   "height": 20 },
+        { "type": "body",     "text": "They can't be reached if the platform\nchanges the rules or you lose access to the account." }
       ]
     },
     {
@@ -43,8 +44,8 @@
       "valign": "bottom",
       "list": true,
       "blocks": [
-        { "type": "body",     "text": "What actually protects you is what you own." },
-        { "type": "spacer",   "height": 32 },
+        { "type": "key",      "text": "What actually protects you\nis what you own." },
+        { "type": "spacer",   "height": 24 },
         { "type": "numbered", "n": 1, "text": "Your email list." },
         { "type": "numbered", "n": 2, "text": "Your website." },
         { "type": "numbered", "n": 3, "text": "An audience that exists outside the app." }
@@ -54,24 +55,29 @@
       "image": "IMG_2461.JPG",
       "valign": "bottom",
       "blocks": [
-        { "type": "sentence", "text": "So every post needs to do one more job besides getting views." },
-        { "type": "body",     "text": "It needs to move people off the platform and onto something you own." }
+        { "type": "body",     "text": "So every post needs to do\none more job besides getting views." },
+        { "type": "spacer",   "height": 16 },
+        { "type": "key",      "text": "It needs to move people\noff the platform\nand onto something you own." }
       ]
     },
     {
       "image": "IMG_9437.JPG",
       "valign": "bottom",
       "blocks": [
-        { "type": "sentence", "text": "Content isn't the asset." },
-        { "type": "spacer",   "height": 12 },
-        { "type": "emphasis", "text": "What it feeds into is." }
+        { "type": "body",     "text": "Content isn't the asset." },
+        { "type": "spacer",   "height": 14 },
+        { "type": "key",      "text": "What it feeds into is.", "annotation": "underline" }
       ]
     },
     {
       "image": "IMG_1491.JPG",
       "valign": "bottom",
       "blocks": [
-        { "type": "body", "text": "If you don't have a system moving people off the platform yet, comment GUIDE and I'll send you the one that walks through it." }
+        { "type": "body",     "text": "If you don't have a system moving people\noff the platform yet —" },
+        { "type": "spacer",   "height": 16 },
+        { "type": "cta",      "text": "comment GUIDE", "annotation": "circle" },
+        { "type": "spacer",   "height": 16 },
+        { "type": "body",     "text": "and I'll send you the one\nthat walks through it." }
       ]
     }
   ]
