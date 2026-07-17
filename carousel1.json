@@ -4,60 +4,73 @@
   "images_dir": "staging",
   "slides": [
     {
-      "style": "hook",
-      "text": "You could hit 100k followers and still be broke.",
       "image": "IMG_1335.JPG",
       "valign": "bottom",
-      "text_shadow": true
+      "blocks": [
+        { "type": "body",     "text": "You could hit 100k followers and" },
+        { "type": "emphasis", "text": "still be broke." }
+      ]
     },
     {
-      "style": "framework",
-      "text": "Every post lives on someone else's platform. Instagram didn't build your business. They just rent you a wall to talk on.",
       "image": "IMG_2531.JPG",
       "valign": "bottom",
-      "text_shadow": true
+      "blocks": [
+        { "type": "sentence", "text": "Every post lives on someone else's platform." },
+        { "type": "sentence", "text": "Instagram didn't build your business." },
+        { "type": "body",     "text": "They just rent you a wall to talk on." }
+      ]
     },
     {
-      "style": "framework",
-      "text": "Change the algorithm and your reach drops overnight. Get banned or shadowbanned and years of work disappear in a day.",
       "image": "IMG_2466.JPG",
       "valign": "bottom",
-      "text_shadow": true
+      "blocks": [
+        { "type": "numbered", "n": 1, "text": "Change the algorithm and your reach drops overnight." },
+        { "type": "numbered", "n": 2, "text": "Get banned or shadowbanned and years of work disappear in a day." }
+      ]
     },
     {
-      "style": "framework",
-      "text": "Followers can't be emailed. They can't be reached if the platform changes the rules or you lose access to the account.",
       "image": "IMG_2154.JPG",
       "valign": "bottom",
-      "text_shadow": true
+      "blocks": [
+        { "type": "heading",  "text": "Followers can't be emailed." },
+        { "type": "spacer",   "height": 16 },
+        { "type": "body",     "text": "They can't be reached if the platform changes the rules or you lose access to the account." }
+      ]
     },
     {
-      "style": "framework",
-      "text": "What actually protects you is what you own. Your email list. Your website. An audience that exists outside the app.",
       "image": "IMG_1589.JPG",
       "valign": "bottom",
-      "text_shadow": true
+      "blocks": [
+        { "type": "body",     "text": "What actually protects you is what you own." },
+        { "type": "spacer",   "height": 32 },
+        { "type": "numbered", "n": 1, "text": "Your email list." },
+        { "type": "numbered", "n": 2, "text": "Your website." },
+        { "type": "numbered", "n": 3, "text": "An audience that exists outside the app." }
+      ]
     },
     {
-      "style": "framework",
-      "text": "So every post needs to do one more job besides getting views. It needs to move people off the platform and onto something you own.",
       "image": "IMG_2461.JPG",
       "valign": "bottom",
-      "text_shadow": true
+      "blocks": [
+        { "type": "sentence", "text": "So every post needs to do one more job besides getting views." },
+        { "type": "body",     "text": "It needs to move people off the platform and onto something you own." }
+      ]
     },
     {
-      "style": "hook",
-      "text": "Content isn't the asset. What it feeds into is.",
       "image": "IMG_9437.JPG",
       "valign": "bottom",
-      "text_shadow": true
+      "blocks": [
+        { "type": "sentence", "text": "Content isn't the asset." },
+        { "type": "spacer",   "height": 12 },
+        { "type": "emphasis", "text": "What it feeds into is." }
+      ]
     },
     {
-      "style": "framework",
-      "text": "If you don't have a system moving people off the platform yet, comment GUIDE and I'll send you the one that walks through it.",
       "image": "IMG_1491.JPG",
       "valign": "bottom",
-      "text_shadow": true
+      "blocks": [
+        { "type": "body", "text": "If you don't have a system moving people off the platform yet, comment GUIDE and I'll send you the one that walks through it." }
+      ]
     }
   ]
 }
