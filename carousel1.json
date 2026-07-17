@@ -7,57 +7,57 @@
       "style": "hook",
       "text": "You could hit 100k followers and still be broke.",
       "image": "IMG_1335.JPG",
-      "scrim": { "direction": "full", "opacity": 0.45 },
-      "valign": "center"
+      "valign": "bottom",
+      "text_shadow": true
     },
     {
       "style": "framework",
       "text": "Every post lives on someone else's platform. Instagram didn't build your business. They just rent you a wall to talk on.",
       "image": "IMG_2531.JPG",
-      "scrim": { "direction": "full", "opacity": 0.60 },
-      "valign": "center"
+      "valign": "bottom",
+      "text_shadow": true
     },
     {
       "style": "framework",
       "text": "Change the algorithm and your reach drops overnight. Get banned or shadowbanned and years of work disappear in a day.",
       "image": "IMG_2466.JPG",
-      "scrim": { "direction": "full", "opacity": 0.58 },
-      "valign": "center"
+      "valign": "bottom",
+      "text_shadow": true
     },
     {
       "style": "framework",
       "text": "Followers can't be emailed. They can't be reached if the platform changes the rules or you lose access to the account.",
       "image": "IMG_2154.JPG",
-      "scrim": { "direction": "full", "opacity": 0.60 },
-      "valign": "center"
+      "valign": "bottom",
+      "text_shadow": true
     },
     {
       "style": "framework",
       "text": "What actually protects you is what you own. Your email list. Your website. An audience that exists outside the app.",
       "image": "IMG_1589.JPG",
-      "scrim": { "direction": "full", "opacity": 0.52 },
-      "valign": "center"
+      "valign": "bottom",
+      "text_shadow": true
     },
     {
       "style": "framework",
       "text": "So every post needs to do one more job besides getting views. It needs to move people off the platform and onto something you own.",
       "image": "IMG_2461.JPG",
-      "scrim": { "direction": "full", "opacity": 0.65 },
-      "valign": "center"
+      "valign": "bottom",
+      "text_shadow": true
     },
     {
       "style": "hook",
       "text": "Content isn't the asset. What it feeds into is.",
       "image": "IMG_9437.JPG",
-      "scrim": { "direction": "full", "opacity": 0.30 },
-      "valign": "center"
+      "valign": "bottom",
+      "text_shadow": true
     },
     {
       "style": "framework",
       "text": "If you don't have a system moving people off the platform yet, comment GUIDE and I'll send you the one that walks through it.",
       "image": "IMG_1491.JPG",
-      "scrim": { "direction": "full", "opacity": 0.55 },
-      "valign": "center"
+      "valign": "bottom",
+      "text_shadow": true
     }
   ]
 }
